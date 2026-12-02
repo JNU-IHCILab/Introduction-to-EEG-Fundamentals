@@ -1,91 +1,53 @@
-# EEG入门学习手册
+# **Python脑电数据处理中文手册 v2.0**  
 
-## 1. 项目简介
+编者：  
+- 路子童 - 麻省理工学院  
+- 李婉如 - 北京大学  
+- 聂露 - 中山大学
+- 赵匡是 - 博睿康
 
-本仓库旨在为实验室新成员提供系统化、循序渐进的脑电（Electroencephalography, EEG）与脑机接口（Brain-Computer Interface, BCI）入门学习资源，帮助初学者快速掌握脑电基础理论、数据预处理、信号处理、特征提取及分类算法，为后续开展相关科研工作奠定基础。
+如对本教程有任务疑问或建议，欢迎通过以下方式联系：  
+1 在公众号”路同学“后台留言  
+2 邮件联系路子童，邮箱为zitonglu1996@gmail.com
 
-仓库整合了国内外优质开源学习资源、基础理论教材、算法教程及实际项目代码，力求实现从理论学习到工程实践、从基础算法到科研应用的有效衔接。
+***
 
-## 2. 资源目录
+第一章: 单被试预处理:  
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ZitongLu1996/Python-EEG-Handbook-CN/blob/master/EEG_CN_Python_Handbook_Preprocessing.ipynb)
 
-| 资料目录 | 主要内容 | 学习目标 |
-|---|---|---|
-| 入门书籍清单 | 脑电信息处理与特征提取、事件相关电位基础等相关书籍 | 建立基础理论知识体系 |
-| Python脑电数据预处理手册 | 数据读取、滤波、重参考、伪迹去除、数据分段与可视化 | 掌握基本脑电数据预处理流程 |
-| 脑电信号处理与机器学习入门 | 信号分析、时频分析、特征提取及机器学习分类算法 | 理解脑电信号处理的基本原理与算法 |
-| 运动想象四分类实战 | 运动想象脑电数据处理、特征提取、模型训练与性能评估 | 掌握完整的脑电分类实验流程 |
+第二章: 基础Python数据处理:  
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ZitongLu1996/Python-EEG-Handbook-CN/blob/master/EEG_CN_Python_Handbook_DataOperations.ipynb)
 
-## 3. 推荐学习路线
+第三章: 多被试分析:  
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ZitongLu1996/Python-EEG-Handbook-CN/blob/master/EEG_CN_Python_Handbook_MultisubjectsAnalysis.ipynb)
 
-### Stage 1：基础理论学习
+第四章: 高级脑电数据分析:  
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ZitongLu1996/Python-EEG-Handbook-CN/blob/master/EEG_CN_Python_Handbook_AdvancedAnalysis.ipynb)
 
-- 脑电信号产生机制与基本特性
-- 脑电采集原理及国际10-20电极系统
-- 脑电频段划分与典型实验范式
-- Python编程与数字信号处理基础
+***
 
-### Stage 2：脑电数据预处理
+### 依赖环境与依赖包
 
-- 脑电数据格式与数据读取
-- 带通滤波与陷波滤波
-- 重参考与坏导联处理
-- 独立成分分析（ICA）与伪迹去除
-- 数据分段、标准化及可视化
+Python >= 3.6  
+MNE >= 1.6  
+NeuroRA >= 1.1.6.11  
+inverted-encoding == 0.2.3
 
-### Stage 3：信号处理与特征提取
+***
 
-- 快速傅里叶变换（FFT）
-- 功率谱密度（PSD）
-- 短时傅里叶变换（STFT）
-- 小波变换（WT）
-- 共空间模式（CSP）
-- 时域、频域及空域特征提取
+**三年前，我们在硕士毕业/进入工作/博士生涯开始前的暑假怀着满腔热情与忐忑发布了《Python脑电数据处理中文手册》第一版。自那以来，我们收到了广大读者的强烈反响与宝贵意见。我们的GitHub项目已经收获了232颗Stars，我的邮箱也时不时会有咨询相关问题的邮件（有部分邮件可能因为邮件太多忘记回复、也可能由于有些问题实在过于基础可以通过其他途径找到答案而没有回复）。**  
 
-### Stage 4：机器学习与分类算法
+**当然，第一版并不是完美的，之后会进行更新也是我们在三年前发布第一版时就有所计划的。我们希望可以不断地完善这个手册、修改旧版本里可能存在的问题、去优化与丰富我们的内容。同时，相关的依赖Python包也在不断更新，随之而来在手册里我们也必然需要进行一些修改。因此，这些因素都是我们更新第二版的基础。同时，非常高兴看到大家开始参考与使用这个手册，这也是对我们整个作者团队莫大的肯定。也正是大家这些正向的反馈激励我们继续前行，而带给了我们更新第二版的动力。**  
 
-- 线性判别分析（LDA）
-- 支持向量机（SVM）
-- 滤波器组共空间模式（FBCSP）
-- 黎曼几何分类方法
-- 脑电深度学习基础
+**在第二版中，我们对手册的结构进行了重新的划分，分成了四个大的章节：单被试预处理、基础Python数据处理、多被试分析、以及高级脑电数据分析。我们主要修改了前一版中出现的一些笔误或描述性错误，在多被试分析章节中介绍了事件相关电位分析与时频分析，而将基于分类的脑电解码和表征相似性分析的部分归类到了高级脑电数据分析章节中，并额外增加了反向编码模型的部分。**  
 
-### Stage 5：运动想象脑电分类实战
+**于此同时，在三月初也发布了英文版的Python EEG Handbook （英文版预印本见PsyArXiv：[https://osf.io/preprints/psyarxiv/dcmke](https://osf.io/preprints/psyarxiv/dcmke)），希望这一手册不仅仅在中文社区、也在英文社区帮助脑电研究人员或希望踏入脑电领域的初学者。**  
 
-以公开运动想象脑电数据集为例，完成从原始数据读取、数据预处理、特征提取、模型训练到分类性能评估的完整实验流程，培养独立开展脑电数据分析与科研实验的能力。
+**我们希望《Python脑电数据处理手册》（无论中文或英文版）能一直作为一个桥梁，不仅仅连接过去和未来，也连接初学者与专家、研究者与开发者，来共同推进脑电数据分析的发展。更重要的是，我们希望通过这一本手册不仅仅能帮助你在技术上取得进步，更能激发你对认知神经科学更深的热爱与探索！**  
 
-## 4. 推荐开发环境
+**再次感谢所有人的支持，期待与你们在学术的路上相遇！**  
 
-| 工具 | 主要用途 |
-|---|---|
-| Python | 基础编程语言 |
-| NumPy | 数值计算 |
-| SciPy | 数字信号处理 |
-| MNE-Python | 脑电数据处理与分析 |
-| Matplotlib | 数据可视化 |
-| Scikit-learn | 传统机器学习 |
-| PyTorch | 深度学习 |
-| Jupyter Notebook | 交互式学习与实验 |
+***
 
-## 5. 推荐开源资源
-
-- [Python EEG Handbook CN](https://github.com/ZitongLu1996/Python-EEG-Handbook-CN)
-- [Neural Signals 101](https://github.com/ChiShengChen/neural-signals-101)
-- [MNE-Python](https://github.com/mne-tools/mne-python)
-- [NeuroDSP](https://github.com/neurodsp-tools/neurodsp)
-- [MOABB](https://github.com/NeuroTechX/moabb)
-- [pyRiemann](https://github.com/pyRiemann/pyRiemann)
-- [Braindecode](https://github.com/braindecode/braindecode)
-
-## 6. 仓库维护与贡献
-
-本仓库作为实验室内部知识积累与学习交流的平台，将持续更新和完善。
-
-欢迎实验室成员补充优质学习资源、算法实现、实验代码、学习笔记及科研经验，共同完善脑电与脑机接口方向的学习资源体系，促进实验室知识共享与科研经验传承。
-
-## 7. 声明与致谢
-
-本仓库以科研学习与学术交流为目的。所收录的第三方资料及开源代码，其版权归原作者或相关权利人所有，使用时应遵守对应的开源协议及版权规定。
-
-感谢所有为脑电信号处理与脑机接口领域作出贡献的开源项目维护者及研究人员。
-
-**希望本仓库能够帮助每一位新加入实验室的同学降低科研入门门槛，逐步建立扎实的理论基础、算法能力与科研实践能力。**
+**你们的转发、分享与建议是我们继续进一步制作更深入文档的动力**  
+**以及，欢迎关注公众号：路同学**
