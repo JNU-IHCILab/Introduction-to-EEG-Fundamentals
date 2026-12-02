@@ -1,0 +1,7 @@
+data/
+logs/
+__pycache__/
+*.pyc
+*.fif
+*.mat
+.DS_Store

@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -l select=1:ncpus=4:mem=16gb:ngpus=1:gpu_type=L40S
+#PBS -l walltime=04:00:00
+#PBS -N eegnet_train
+#PBS -o /rds/general/user/ys5320/home/eeg_project/logs/eegnet_train.log
+#PBS -e /rds/general/user/ys5320/home/eeg_project/logs/eegnet_train.err
+
+cd /rds/general/user/ys5320/home/eeg_project/notebooks
+
+source /rds/general/user/ys5320/home/anaconda3/etc/profile.d/conda.sh
+conda activate eeg
+
+
+python 03_EEGNet_train.py
